@@ -224211,6 +224211,8 @@ Star Trek Adversaries:
 Star Trek DAC:
   pageId: 164063
   steam: 4320
+Star Trek Fleet Command:
+  pageId: 223682
 Star Trek Online:
   lutris: star-trek-online
   pageId: 4980
@@ -224311,6 +224313,8 @@ Star Trek Timelines:
 "Star Trek: En Territoire Alien":
   pageId: 114528
   steam: 943630
+"Star Trek: First Contact":
+  pageId: 223671
 "Star Trek: Generations":
   pageId: 146276
   templates:
@@ -224424,8 +224428,12 @@ Star Trek Timelines:
   templates:
     - "{{Game data/config|Windows|C:\\Program Files (x86)\\Warp2\\ShipMain\\PREFS.cxt}}"
     - "{{Game data/saves|Windows|C:\\Program Files (x86)\\Warp2\\ShipMain\\USR}}"
+"Star Trek: Strategic Operations Simulator":
+  pageId: 223681
 "Star Trek: The Game Show":
   pageId: 175178
+"Star Trek: The Kobayashi Alternative":
+  pageId: 223680
 "Star Trek: The Next Generation - Birth of the Federation":
   pageId: 170478
   templates:
@@ -224437,6 +224445,8 @@ Star Trek Timelines:
   templates:
     - "{{Game data/config|Windows|{{p|game}}\\System\\khg.ini}}"
     - "{{Game data/saves|Windows|{{p|game}}\\Save}}"
+"Star Trek: The Next Generation - The Transinium Challenge":
+  pageId: 223669
 "Star Trek: The Next Generation – A Final Unity":
   pageId: 157332
   renamedFrom:
@@ -224444,6 +224454,10 @@ Star Trek Timelines:
   templates:
     - "{{Game data/config|DOS|{{p|game}}\\STTNG.INI}}"
     - "{{Game data/saves|DOS|{{p|game}}\\SAVEGAME\\SAVEGAME.*}}"
+"Star Trek: The Promethean Prophecy":
+  pageId: 223678
+"Star Trek: The Rebel Universe":
+  pageId: 223674
 "Star Trek: Voyager - Across the Unknown":
   cloud:
     epic: true
